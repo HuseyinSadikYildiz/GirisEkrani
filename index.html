@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giriş ve Kayıt Paneli</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="container">
+    <div class="form-container sign-up-container">
+        <form action="#">
+            <h1>Hesap Oluştur</h1>
+            <input type="text" placeholder="Ad Soyad" />
+            <input type="email" placeholder="E-posta" />
+            <input type="password" placeholder="Şifre" />
+            <button>Kayıt Ol</button>
+        </form>
+    </div>
+
+    <div class="form-container sign-in-container">
+        <form action="#">
+            <h1>Giriş Yap</h1>
+            <input type="email" placeholder="E-posta" />
+            <input type="password" placeholder="Şifre" />
+            <a href="#">Şifremi Unuttum?</a>
+            <button>Giriş Yap</button>
+        </form>
+    </div>
+
+    <div class="overlay-container">
+        <div class="overlay">
+            <div class="overlay-panel overlay-left">
+                <h1>Tekrar Merhaba!</h1>
+                <p>Zaten bir hesabın var mı? Hemen giriş yap.</p>
+                <button class="ghost" id="signIn">Giriş Yap</button>
+            </div>
+            <div class="overlay-panel overlay-right">
+                <h1>Selam!</h1>
+                <p>Hala kayıt olmadın mı? Bilgilerini gir ve aramıza katıl.</p>
+                <button class="ghost" id="signUp">Kayıt Ol</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
